@@ -7,7 +7,7 @@ DE = {
     "tag4": "4-Gang",
     "menu": [
         ("Saibling, du Bohne!", None, "mit Nadelfisolen-Sakura-Salsa, mazeriertem Kopfsalat und saurer Sansho Milch", "33", True, None, False),
-        ("Beef Tatar Cold Dog", None, "mit Ganserlfett, Letscho Kimchi Gremolata und Sauce Kettanaise", "38", True, None, False),
+        ("MC Hamachi, Gesundheit!", None, "Tatar vom Kiemenstück mit Shiso Smarties, Gurkenobers und Kamota Toppings", "38", True, None, False),
         ("Waller Beinhart", None, "mit gebackenem Waller, lackiertem Aal, Lauchgerstl, Selzthaler Negi Ponzu und Schalotten Nage", "45", False, None, False),
         ("Altsteirisches Backfleisch vom Schweinderl", None, "auf warmem Eierstich mit marinierten Roten Rüben, steirischem Apfelessig, Kren und junger Kapuzinerkresse", "48", False, None, False),
         ("Linzer Auge „Reh Rossini“", None, "mit Rehrücken aus Tiroler Jagd, Blaukraut Watschn, Ganserlleber und Périgord Trüffelnaise", "63", True, None, False),
@@ -61,7 +61,7 @@ EN = {
     "tag4": "4-course",
     "menu": [
         ("Char, You Silly Bean!", None, "Arctic char with green bean and sakura salsa, macerated butterhead lettuce and sour sansho milk", "33", True, None, False),
-        ("Beef Tartare Cold Dog", None, "with goose fat, lecsó kimchi gremolata and Kettanaise sauce", "38", True, None, False),
+        ("MC Hamachi, Gesundheit!", None, "Fish collar tartare with shiso smarties, whipped cucumber cream and Kamota toppings", "38", True, None, False),
         ("Hardcore Catfish", None, "with fried wels catfish, glazed eel, leek barley, Selzthal negi ponzu and shallot nage", "45", False, None, False),
         ("Old Styrian Breaded Pork", None, "on warm savoury egg custard with marinated beetroot, Styrian apple vinegar, horseradish and young nasturtium", "48", False, None, False),
         ("Linzer Eye “Venison Rossini”", None, "with saddle of venison from Tyrolean hunt, red cabbage “Watschn”, goose liver and Périgord truffle-naise", "63", True, None, False),
