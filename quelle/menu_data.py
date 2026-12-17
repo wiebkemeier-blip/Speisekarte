@@ -1,4 +1,4 @@
-# Aktueller Inhalt der Speisekarte Kettner's Kamota (Stand 24. November 2026)
+# Aktueller Inhalt der Speisekarte Kettner's Kamota (Stand 17. Dezember 2026)
 # Gericht: (Name, Vorzeile, Beschreibung, Preis, 4-Gang, Menü-Aufpreis, gold)
 
 DE = {
@@ -6,7 +6,7 @@ DE = {
     "ch1": "Küss die Hand", "ch2": "Wirtshausklassiker", "ch3": "Extrawurst",
     "tag4": "4-Gang",
     "menu": [
-        ("Saibling, du Bohne!", None, "mit Nadelfisolen-Sakura-Salsa, mazeriertem Kopfsalat und saurer Sansho Milch", "33", True, None, False),
+        ("Tatar vom Kiemenstück", None, "mit Shiso Smarties, Gurkenobers und Kamota Toppings", "33", True, None, False),
         ("Beef Tatar Cold Dog", None, "mit Ganserlfett, Letscho Kimchi Gremolata und Sauce Kettanaise", "38", True, None, False),
         ("Waller Beinhart", None, "mit gebackenem Waller, lackiertem Aal, Lauchgerstl, Selzthaler Negi Ponzu und Schalotten Nage", "45", False, None, False),
         ("Altsteirisches Backfleisch vom Kalbsbackerl", None, "auf warmem Eierstich mit marinierten Roten Rüben, steirischem Apfelessig, Kren und junger Kapuzinerkresse", "48", False, None, False),
@@ -60,7 +60,7 @@ EN = {
     "ch1": "I Kiss Your Hand", "ch2": "Pub Classics", "ch3": "Special Treatment",
     "tag4": "4-course",
     "menu": [
-        ("Char, You Silly Bean!", None, "Arctic char with green bean and sakura salsa, macerated butterhead lettuce and sour sansho milk", "33", True, None, False),
+        ("Fish Collar Tartare", None, "with shiso smarties, whipped cucumber cream and Kamota toppings", "33", True, None, False),
         ("Beef Tartare Cold Dog", None, "with goose fat, lecsó kimchi gremolata and Kettanaise sauce", "38", True, None, False),
         ("Hardcore Catfish", None, "with fried wels catfish, glazed eel, leek barley, Selzthal negi ponzu and shallot nage", "45", False, None, False),
         ("Old Styrian Breaded Veal Cheek", None, "on warm savoury egg custard with marinated beetroot, Styrian apple vinegar, horseradish and young nasturtium", "48", False, None, False),
