@@ -6,10 +6,10 @@ DE = {
     "ch1": "Küss die Hand", "ch2": "Wirtshausklassiker", "ch3": "Extrawurst",
     "tag4": "4-Gang",
     "menu": [
-        ("Tatar vom Kiemenstück", None, "mit Shiso Smarties, Gurkenobers und Kamota Toppings", "33", True, None, False),
+        ("MC Hamach-Gesundheit!", None, "Tatar vom Kiemenstück mit Shiso Smarties, Gurkenobers und Kamota Toppings", "33", True, None, False),
         ("Beef Tatar Cold Dog", None, "mit Ganserlfett, Letscho Kimchi Gremolata und Sauce Kettanaise", "38", True, None, False),
         ("Waller Beinhart", None, "mit gebackenem Waller, lackiertem Aal, Lauchgerstl, Selzthaler Negi Ponzu und Schalotten Nage", "45", False, None, False),
-        ("Altsteirisches Backfleisch vom Kalbsbackerl", None, "auf warmem Eierstich mit marinierten Roten Rüben, steirischem Apfelessig, Kren und junger Kapuzinerkresse", "48", False, None, False),
+        ("Altsteirisches Backfleisch vom Schweinderl", None, "auf warmem Eierstich mit marinierten Roten Rüben, steirischem Apfelessig, Kren und junger Kapuzinerkresse", "48", False, None, False),
         ("Linzer Auge „Reh Rossini“", None, "mit Rehrücken aus Tiroler Jagd, Blaukraut Watschn, Ganserlleber und Périgord Trüffelnaise", "63", True, None, False),
         ("Kamotes Kaasbretl", None, "mit Käse von der Kaas Kate und „Affineur Jumi“", "28", False, None, True),
         ("Gspusi aus dem Schilcherland", None, "vom Blauen Wildbacher mit Ennstaler Rahm", "22", True, None, False),
@@ -21,7 +21,7 @@ DE = {
     "gold_note": "Gold markierte Gerichte sind nicht im Menü enthalten – gerne als Ergänzung.",
     "veg": "Gerne offerieren wir Ihnen auch ein vegetarisches oder veganes Menü – sprechen Sie uns einfach an!",
     "extra_label": "Kleine Extrawurst",
-    "extras": [("Wintertrüffel", "4 g", "20"), ("N25 Caviar", "10 g", "25")],
+    "extras": [("Schwarzer Wintertrüffel", "4 g", "25"), ("N25 Caviar", "10 g", "35")],
     "classics": [
         ("Backhendl „Kamota“", None, "Ennstaler Gewürz, Paprika Sabayon, Marinade vom Bergpfeffer & Pfefferoni", "29 | 35", False, None, False),
         ("Rottenmanner Kaasnocken", None, "mit Bergkaas, knusprigen Schalotten & Yuzu Weinsosserl", "27", False, None, False),
@@ -60,10 +60,10 @@ EN = {
     "ch1": "I Kiss Your Hand", "ch2": "Pub Classics", "ch3": "Special Treatment",
     "tag4": "4-course",
     "menu": [
-        ("Fish Collar Tartare", None, "with shiso smarties, whipped cucumber cream and Kamota toppings", "33", True, None, False),
+        ("MC Hamach-Gesundheit!", None, "Fish collar tartare with shiso smarties, whipped cucumber cream and Kamota toppings", "33", True, None, False),
         ("Beef Tartare Cold Dog", None, "with goose fat, lecsó kimchi gremolata and Kettanaise sauce", "38", True, None, False),
         ("Hardcore Catfish", None, "with fried wels catfish, glazed eel, leek barley, Selzthal negi ponzu and shallot nage", "45", False, None, False),
-        ("Old Styrian Breaded Veal Cheek", None, "on warm savoury egg custard with marinated beetroot, Styrian apple vinegar, horseradish and young nasturtium", "48", False, None, False),
+        ("Old Styrian Breaded Pork", None, "on warm savoury egg custard with marinated beetroot, Styrian apple vinegar, horseradish and young nasturtium", "48", False, None, False),
         ("Linzer Eye “Venison Rossini”", None, "with saddle of venison from Tyrolean hunt, red cabbage “Watschn”, goose liver and Périgord truffle-naise", "63", True, None, False),
         ("Kamota’s Cheese Board", None, "with cheese from Kaas Kate and “Affineur Jumi”", "28", False, None, True),
         ("Gspusi from Schilcherland", None, "made from Blauer Wildbacher wine with Ennstal cream", "22", True, None, False),
@@ -75,7 +75,7 @@ EN = {
     "gold_note": "Dishes marked in gold are not part of the menu – happy to add them as an extra.",
     "veg": "We are also happy to offer you a vegetarian or vegan menu – just ask us!",
     "extra_label": "Small extra treat",
-    "extras": [("Winter truffle", "4 g", "20"), ("N25 caviar", "10 g", "25")],
+    "extras": [("Black winter truffle", "4 g", "25"), ("N25 caviar", "10 g", "35")],
     "classics": [
         ("Fried Chicken “Kamota”", None, "Ennstal spices, paprika sabayon, mountain pepper marinade & hot peppers", "29 | 35", False, None, False),
         ("Rottenmann Cheese Spätzle", None, "with mountain cheese, crispy shallots & yuzu wine sauce", "27", False, None, False),
