@@ -11,12 +11,13 @@ def dishes(items, d):
     for it in items:
         name, pre, desc, price, four, supp, gold = it[:7]
         rec = it[7] if len(it) > 7 else None
+        rec_price = it[8] if len(it) > 8 else None
         tags = f'<span class="tag">{E(d["tag4"])}</span>' if four else ""
         supp_html = f'<span class="supp">{E(supp)}</span>' if supp else ""
         pre_html = f'<p class="pre">{E(pre)}</p>' if pre else ""
         out.append(f'''
       <li class="dish{' gold' if gold else ''}">
-        <div class="dtext">{pre_html}<h3>{E(name)}</h3><p class="desc">{E(desc)}</p>{f'<p class="rec">{E(rec)}</p>' if rec else ''}</div>
+        <div class="dtext">{pre_html}<h3>{E(name)}</h3><p class="desc">{E(desc)}</p>{f'<p class="rec"><span>{E(rec)}</span>' + (f'<span class="recprice">{E(rec_price)}</span>' if rec_price else '') + '</p>' if rec else ''}</div>
         <div class="dside"><span class="price">{E(price)}</span>{tags}{supp_html}</div>
       </li>''')
     return '<ul class="dishes">' + "".join(out) + "</ul>"
@@ -110,7 +111,8 @@ ul{list-style:none;margin:0;padding:0}
 .dtext{min-width:0;flex:1}
 .dish h3,.dname{margin:0;font-weight:500;font-size:15px;letter-spacing:.06em;text-transform:uppercase}
 .dname{text-transform:none;letter-spacing:.01em;font-size:16px}
-.rec{margin:6px 0 0;color:var(--gold);font-size:14px}
+.rec{margin:6px 0 0;color:var(--gold);font-size:14px;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.recprice{font-weight:500;font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .pre{margin:0 0 2px;color:var(--muted);font-size:14px}
 .desc{margin:3px 0 0;color:var(--muted);font-size:15px;line-height:1.45;max-width:58ch}
 .dside{display:flex;flex-direction:column;align-items:flex-end;gap:6px;flex:none;text-align:right}
