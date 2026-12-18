@@ -1,4 +1,4 @@
-# Aktueller Inhalt der Speisekarte Kettner's Kamota (Stand 17. Dezember 2026)
+# Aktueller Inhalt der Speisekarte Kettner's Kamota (Stand 18. Dezember 2026)
 # Gericht: (Name, Vorzeile, Beschreibung, Preis, 4-Gang, Menü-Aufpreis, gold)
 
 DE = {
@@ -9,8 +9,8 @@ DE = {
         ("Saibling, du Bohne!", None, "mit Nadelfisolen-Sakura-Salsa, mazeriertem Kopfsalat und saurer Sansho Milch", "33", True, None, False),
         ("MC Hamachi, Gesundheit!", None, "Tatar vom Kiemenstück mit Shiso Smarties, Gurkenobers und Kamota Toppings", "38", True, None, False),
         ("Waller Beinhart", None, "mit gebackenem Waller, lackiertem Aal, Lauchgerstl, Selzthaler Negi Ponzu und Schalotten Nage", "45", False, None, False),
-        ("Altsteirisches Backfleisch vom Schweinderl", None, "auf warmem Eierstich mit marinierten Roten Rüben, steirischem Apfelessig, Kren und junger Kapuzinerkresse", "48", False, None, False),
-        ("Linzer Auge „Reh Rossini“", None, "mit Rehrücken aus Tiroler Jagd, Blaukraut Watschn, Ganserlleber und Périgord Trüffelnaise", "63", True, None, False),
+        ("Schladminger Eintopf", None, "mit confiertem Ragout vom G’flügerl, souffliertem Erdäpfelschmarrn, steirischer Kren-Nage & Sashimi von Roten Rüben", "48", False, None, False, "Wenn schon, denn schon: Wir empfehlen 15 g N25 Caviar für 52,50 €"),
+        ("Schleich di, du Wachterl!", None, "mit Gspusi von der Vogesen Wachtel, Castelfranco Kalamansi Wasabi Blaukraut, gebratener Ganserlleber und Périgord Trüffelnaise", "63", True, None, False),
         ("Kamotes Kaasbretl", None, "mit Käse von der Kaas Kate und „Affineur Jumi“", "28", False, None, True),
         ("Gspusi aus dem Schilcherland", None, "vom Blauen Wildbacher mit Ennstaler Rahm", "22", True, None, False),
         # vorübergehend raus (20.11.2026): ("Kaffeefahrt", None, "mit geeistem Kamota Arabica, karamellisiertem Blätterteig & mazerierten Himbeeren", "25", True, None, False),
@@ -63,8 +63,8 @@ EN = {
         ("Char, You Silly Bean!", None, "Arctic char with green bean and sakura salsa, macerated butterhead lettuce and sour sansho milk", "33", True, None, False),
         ("MC Hamachi, Gesundheit!", None, "Fish collar tartare with shiso smarties, whipped cucumber cream and Kamota toppings", "38", True, None, False),
         ("Hardcore Catfish", None, "with fried wels catfish, glazed eel, leek barley, Selzthal negi ponzu and shallot nage", "45", False, None, False),
-        ("Old Styrian Breaded Pork", None, "on warm savoury egg custard with marinated beetroot, Styrian apple vinegar, horseradish and young nasturtium", "48", False, None, False),
-        ("Linzer Eye “Venison Rossini”", None, "with saddle of venison from Tyrolean hunt, red cabbage “Watschn”, goose liver and Périgord truffle-naise", "63", True, None, False),
+        ("Schladming Stew", None, "with confit poultry ragout, soufflé potato Schmarrn, Styrian horseradish nage & beetroot sashimi", "48", False, None, False, "Go all the way: we recommend 15 g N25 caviar for €52.50"),
+        ("Get Lost, Little Quail!", None, "with Gspusi of Vosges quail, Castelfranco calamansi wasabi red cabbage, pan-fried goose liver and Périgord truffle-naise", "63", True, None, False),
         ("Kamota’s Cheese Board", None, "with cheese from Kaas Kate and “Affineur Jumi”", "28", False, None, True),
         ("Gspusi from Schilcherland", None, "made from Blauer Wildbacher wine with Ennstal cream", "22", True, None, False),
         # vorübergehend raus (20.11.2026): ("Coffee Trip", None, "with iced Kamota Arabica, caramelised puff pastry & macerated raspberries", "25", True, None, False),
